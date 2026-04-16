@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umbrix Network</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #0d0d0d; color: #fff; }
+
+    header {
+      background: #111;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #222;
+    }
+
+    header h1 { color: #a855f7; }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #ccc;
+      cursor: pointer;
+    }
+
+    nav a:hover { color: #a855f7; }
+
+    .page { display: none; padding: 60px 40px; }
+    .active { display: block; }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 { font-size: 3rem; color: #a855f7; }
+    .hero p { color: #aaa; margin-top: 10px; }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #a855f7;
+      border-radius: 8px;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+
+    .section-title { font-size: 2rem; margin-bottom: 20px; color: #a855f7; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #222;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover { transform: translateY(-5px); border-color: #a855f7; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #222;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Umbrix</h1>
+  <nav>
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('store')">Store</a>
+    <a onclick="showPage('ranks')">Ranks</a>
+    <a onclick="showPage('announcements')">Announcements</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<div id="home" class="page active">
+  <div class="hero">
+    <h2>Welcome to Umbrix</h2>
+    <p>Best Lifesteal Experience</p>
+    <button class="btn">Play Now</button>
+  </div>
+</div>
+
+<!-- STORE PAGE -->
+<div id="store" class="page">
+  <h2 class="section-title">Store</h2>
+  <div class="cards">
+    <div class="card">Scout Rank</div>
+    <div class="card">Captain Rank</div>
+    <div class="card">Noble Rank</div>
+    <div class="card">Baron Rank</div>
+    <div class="card">Lord Rank</div>
+    <div class="card">Mythic Rank</div>
+    <div class="card">King Rank</div>
+    <div class="card">Overlord Rank</div>
+  </div>
+</div>
+
+<!-- RANKS PAGE -->
+<div id="ranks" class="page">
+  <h2 class="section-title">Ranks Info</h2>
+  <div class="cards">
+    <div class="card">Scout - Basic perks</div>
+    <div class="card">Captain - More homes</div>
+    <div class="card">Noble - Extra kits</div>
+    <div class="card">Baron - Better rewards</div>
+    <div class="card">Lord - VIP perks</div>
+    <div class="card">Mythic - OP kits</div>
+    <div class="card">King - Elite perks</div>
+    <div class="card">Overlord - Ultimate power</div>
+  </div>
+</div>
+
+<!-- ANNOUNCEMENTS -->
+<div id="announcements" class="page">
+  <h2 class="section-title">Announcements</h2>
+  <div class="cards">
+    <div class="card">Server Launch Soon</div>
+    <div class="card">New Updates Coming</div>
+    <div class="card">Join Discord</div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Umbrix Network</p>
+</footer>
+
+<script>
+  function showPage(pageId) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(pageId).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
